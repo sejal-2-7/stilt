@@ -1,0 +1,921 @@
+{
+ "format": "stilt-lot",
+ "version": 1,
+ "name": "Neem Residency, planned",
+ "drawing": [
+  "||||#||||#||||.||||#||||#||||",
+  "||||#||||#||||.||||#||||#||||",
+  "||||#||||#||||.||||#||||#||||",
+  ".............................",
+  "||||1||||#||||.||||2||||#||||",
+  "||||#||||#||||.||||#||||#||||",
+  "              .",
+  "              G"
+ ],
+ "cars": [
+  {
+   "id": "A-1001",
+   "colour": "silver",
+   "building": "A",
+   "returns": "20:11",
+   "leaves": "09:00",
+   "spot": 116
+  },
+  {
+   "id": "A-1003",
+   "colour": "blue",
+   "building": "A",
+   "returns": "19:46",
+   "leaves": "08:40",
+   "spot": 47
+  },
+  {
+   "id": "A-1004",
+   "colour": "red",
+   "building": "A",
+   "returns": "18:25",
+   "leaves": null,
+   "spot": 2
+  },
+  {
+   "id": "A-103",
+   "colour": "white",
+   "building": "A",
+   "returns": "20:44",
+   "leaves": "08:14",
+   "spot": 41
+  },
+  {
+   "id": "A-104",
+   "colour": "silver",
+   "building": "A",
+   "returns": "18:55",
+   "leaves": "09:03",
+   "spot": 106
+  },
+  {
+   "id": "A-1101",
+   "colour": "white",
+   "building": "A",
+   "returns": "18:43",
+   "leaves": "08:57",
+   "spot": 111
+  },
+  {
+   "id": "A-1103",
+   "colour": "silver",
+   "building": "A",
+   "returns": "19:42",
+   "leaves": "07:10",
+   "spot": 80
+  },
+  {
+   "id": "A-1201",
+   "colour": "blue",
+   "building": "A",
+   "returns": "18:44",
+   "leaves": "08:47",
+   "spot": 91
+  },
+  {
+   "id": "A-1202",
+   "colour": "blue",
+   "building": "A",
+   "returns": "20:51",
+   "leaves": "09:31",
+   "spot": 76
+  },
+  {
+   "id": "A-1203",
+   "colour": "brown",
+   "building": "A",
+   "returns": "19:42",
+   "leaves": "07:26",
+   "spot": 72
+  },
+  {
+   "id": "A-1204",
+   "colour": "red",
+   "building": "A",
+   "returns": "18:42",
+   "leaves": null,
+   "spot": 26
+  },
+  {
+   "id": "A-1301",
+   "colour": "white",
+   "building": "A",
+   "returns": "19:15",
+   "leaves": "08:34",
+   "spot": 46
+  },
+  {
+   "id": "A-1302",
+   "colour": "white",
+   "building": "A",
+   "returns": "20:45",
+   "leaves": "09:09",
+   "spot": 60
+  },
+  {
+   "id": "A-1401",
+   "colour": "blue",
+   "building": "A",
+   "returns": "20:52",
+   "leaves": null,
+   "spot": 25
+  },
+  {
+   "id": "A-1403",
+   "colour": "white",
+   "building": "A",
+   "returns": "19:59",
+   "leaves": "08:46",
+   "spot": 77
+  },
+  {
+   "id": "A-1404",
+   "colour": "white",
+   "building": "A",
+   "returns": "20:40",
+   "leaves": "10:09",
+   "spot": 27
+  },
+  {
+   "id": "A-1501",
+   "colour": "white",
+   "building": "A",
+   "returns": "20:53",
+   "leaves": "10:42",
+   "spot": 39
+  },
+  {
+   "id": "A-1502",
+   "colour": "red",
+   "building": "A",
+   "returns": "21:43",
+   "leaves": "10:32",
+   "spot": 89
+  },
+  {
+   "id": "A-1504",
+   "colour": "brown",
+   "building": "A",
+   "returns": "19:06",
+   "leaves": "09:32",
+   "spot": 110
+  },
+  {
+   "id": "A-1602",
+   "colour": "brown",
+   "building": "A",
+   "returns": "20:22",
+   "leaves": "05:46",
+   "spot": 67
+  },
+  {
+   "id": "A-1603",
+   "colour": "silver",
+   "building": "A",
+   "returns": "19:16",
+   "leaves": null,
+   "spot": 114
+  },
+  {
+   "id": "A-1604",
+   "colour": "white",
+   "building": "A",
+   "returns": "20:14",
+   "leaves": "09:44",
+   "spot": 117
+  },
+  {
+   "id": "A-1701",
+   "colour": "white",
+   "building": "A",
+   "returns": "18:14",
+   "leaves": "08:57",
+   "spot": 7
+  },
+  {
+   "id": "A-1702",
+   "colour": "white",
+   "building": "A",
+   "returns": "20:15",
+   "leaves": "08:27",
+   "spot": 57
+  },
+  {
+   "id": "A-1703",
+   "colour": "silver",
+   "building": "A",
+   "returns": "18:49",
+   "leaves": null,
+   "spot": 10
+  },
+  {
+   "id": "A-1704",
+   "colour": "white",
+   "building": "A",
+   "returns": "20:26",
+   "leaves": "05:46",
+   "spot": 30
+  },
+  {
+   "id": "A-1801",
+   "colour": "grey",
+   "building": "A",
+   "returns": "19:58",
+   "leaves": "11:03",
+   "spot": 113
+  },
+  {
+   "id": "A-1802",
+   "colour": "brown",
+   "building": "A",
+   "returns": "19:44",
+   "leaves": "09:12",
+   "spot": 45
+  },
+  {
+   "id": "A-1804",
+   "colour": "red",
+   "building": "A",
+   "returns": "20:59",
+   "leaves": "07:13",
+   "spot": 71
+  },
+  {
+   "id": "A-1901",
+   "colour": "red",
+   "building": "A",
+   "returns": "20:02",
+   "leaves": "10:17",
+   "spot": 13
+  },
+  {
+   "id": "A-1902",
+   "colour": "blue",
+   "building": "A",
+   "returns": "19:49",
+   "leaves": "06:24",
+   "spot": 96
+  },
+  {
+   "id": "A-1903",
+   "colour": "white",
+   "building": "A",
+   "returns": "19:52",
+   "leaves": null,
+   "spot": 1
+  },
+  {
+   "id": "A-1904",
+   "colour": "blue",
+   "building": "A",
+   "returns": "19:22",
+   "leaves": "08:10",
+   "spot": 109
+  },
+  {
+   "id": "A-201",
+   "colour": "silver",
+   "building": "A",
+   "returns": "19:41",
+   "leaves": "06:19",
+   "spot": 81
+  },
+  {
+   "id": "A-202",
+   "colour": "white",
+   "building": "A",
+   "returns": "20:03",
+   "leaves": "08:51",
+   "spot": 32
+  },
+  {
+   "id": "A-203",
+   "colour": "silver",
+   "building": "A",
+   "returns": "21:16",
+   "leaves": "08:47",
+   "spot": 63
+  },
+  {
+   "id": "A-204",
+   "colour": "blue",
+   "building": "A",
+   "returns": "20:02",
+   "leaves": null,
+   "spot": 50
+  },
+  {
+   "id": "A-301",
+   "colour": "grey",
+   "building": "A",
+   "returns": "20:19",
+   "leaves": "09:28",
+   "spot": 94
+  },
+  {
+   "id": "A-302",
+   "colour": "red",
+   "building": "A",
+   "returns": "21:34",
+   "leaves": "07:30",
+   "spot": 92
+  },
+  {
+   "id": "A-304",
+   "colour": "silver",
+   "building": "A",
+   "returns": "18:53",
+   "leaves": "08:43",
+   "spot": 22
+  },
+  {
+   "id": "A-401",
+   "colour": "red",
+   "building": "A",
+   "returns": "19:35",
+   "leaves": "05:33",
+   "spot": 62
+  },
+  {
+   "id": "A-402",
+   "colour": "silver",
+   "building": "A",
+   "returns": "19:30",
+   "leaves": "08:43",
+   "spot": 83
+  },
+  {
+   "id": "A-403",
+   "colour": "white",
+   "building": "A",
+   "returns": "19:39",
+   "leaves": null,
+   "spot": 15
+  },
+  {
+   "id": "A-502",
+   "colour": "white",
+   "building": "A",
+   "returns": "19:13",
+   "leaves": "08:00",
+   "spot": 102
+  },
+  {
+   "id": "A-601",
+   "colour": "white",
+   "building": "A",
+   "returns": "18:48",
+   "leaves": null,
+   "spot": 23
+  },
+  {
+   "id": "A-602",
+   "colour": "red",
+   "building": "A",
+   "returns": "19:48",
+   "leaves": "06:05",
+   "spot": 86
+  },
+  {
+   "id": "A-603",
+   "colour": "silver",
+   "building": "A",
+   "returns": "19:49",
+   "leaves": null,
+   "spot": 108
+  },
+  {
+   "id": "A-604",
+   "colour": "white",
+   "building": "A",
+   "returns": "18:30",
+   "leaves": "09:17",
+   "spot": 115
+  },
+  {
+   "id": "A-701",
+   "colour": "silver",
+   "building": "A",
+   "returns": "19:23",
+   "leaves": null,
+   "spot": 4
+  },
+  {
+   "id": "A-702",
+   "colour": "white",
+   "building": "A",
+   "returns": "18:26",
+   "leaves": "09:07",
+   "spot": 19
+  },
+  {
+   "id": "A-703",
+   "colour": "grey",
+   "building": "A",
+   "returns": "20:39",
+   "leaves": "09:40",
+   "spot": 18
+  },
+  {
+   "id": "A-801",
+   "colour": "white",
+   "building": "A",
+   "returns": "18:56",
+   "leaves": "09:55",
+   "spot": 107
+  },
+  {
+   "id": "A-803",
+   "colour": "blue",
+   "building": "A",
+   "returns": "19:53",
+   "leaves": "06:04",
+   "spot": 73
+  },
+  {
+   "id": "A-804",
+   "colour": "brown",
+   "building": "A",
+   "returns": "21:46",
+   "leaves": "10:04",
+   "spot": 49
+  },
+  {
+   "id": "A-901",
+   "colour": "silver",
+   "building": "A",
+   "returns": "19:17",
+   "leaves": "07:44",
+   "spot": 78
+  },
+  {
+   "id": "A-902",
+   "colour": "red",
+   "building": "A",
+   "returns": "21:16",
+   "leaves": "09:42",
+   "spot": 93
+  },
+  {
+   "id": "A-903",
+   "colour": "white",
+   "building": "A",
+   "returns": "19:43",
+   "leaves": null,
+   "spot": 9
+  },
+  {
+   "id": "A-904",
+   "colour": "white",
+   "building": "A",
+   "returns": "19:11",
+   "leaves": "08:13",
+   "spot": 112
+  },
+  {
+   "id": "B-1001",
+   "colour": "silver",
+   "building": "B",
+   "returns": "20:13",
+   "leaves": "08:46",
+   "spot": 58
+  },
+  {
+   "id": "B-1002",
+   "colour": "white",
+   "building": "B",
+   "returns": "19:11",
+   "leaves": "07:18",
+   "spot": 88
+  },
+  {
+   "id": "B-1003",
+   "colour": "grey",
+   "building": "B",
+   "returns": "18:28",
+   "leaves": "08:20",
+   "spot": 31
+  },
+  {
+   "id": "B-102",
+   "colour": "blue",
+   "building": "B",
+   "returns": "21:19",
+   "leaves": "07:19",
+   "spot": 53
+  },
+  {
+   "id": "B-1102",
+   "colour": "white",
+   "building": "B",
+   "returns": "19:11",
+   "leaves": "10:40",
+   "spot": 24
+  },
+  {
+   "id": "B-1103",
+   "colour": "brown",
+   "building": "B",
+   "returns": "19:16",
+   "leaves": "07:56",
+   "spot": 119
+  },
+  {
+   "id": "B-1201",
+   "colour": "blue",
+   "building": "B",
+   "returns": "19:04",
+   "leaves": "08:47",
+   "spot": 34
+  },
+  {
+   "id": "B-1202",
+   "colour": "silver",
+   "building": "B",
+   "returns": "18:09",
+   "leaves": "05:58",
+   "spot": 75
+  },
+  {
+   "id": "B-1203",
+   "colour": "white",
+   "building": "B",
+   "returns": "18:07",
+   "leaves": "07:15",
+   "spot": 6
+  },
+  {
+   "id": "B-1204",
+   "colour": "blue",
+   "building": "B",
+   "returns": "17:44",
+   "leaves": "08:36",
+   "spot": 29
+  },
+  {
+   "id": "B-1301",
+   "colour": "silver",
+   "building": "B",
+   "returns": "18:49",
+   "leaves": "07:22",
+   "spot": 97
+  },
+  {
+   "id": "B-1302",
+   "colour": "brown",
+   "building": "B",
+   "returns": "21:30",
+   "leaves": "09:06",
+   "spot": 42
+  },
+  {
+   "id": "B-1303",
+   "colour": "white",
+   "building": "B",
+   "returns": "20:01",
+   "leaves": "08:55",
+   "spot": 43
+  },
+  {
+   "id": "B-1403",
+   "colour": "brown",
+   "building": "B",
+   "returns": "21:26",
+   "leaves": "09:11",
+   "spot": 84
+  },
+  {
+   "id": "B-1404",
+   "colour": "grey",
+   "building": "B",
+   "returns": "20:06",
+   "leaves": "07:29",
+   "spot": 85
+  },
+  {
+   "id": "B-1501",
+   "colour": "grey",
+   "building": "B",
+   "returns": "20:04",
+   "leaves": "08:49",
+   "spot": 59
+  },
+  {
+   "id": "B-1502",
+   "colour": "white",
+   "building": "B",
+   "returns": "20:24",
+   "leaves": "07:09",
+   "spot": 61
+  },
+  {
+   "id": "B-1503",
+   "colour": "red",
+   "building": "B",
+   "returns": "19:29",
+   "leaves": "08:26",
+   "spot": 17
+  },
+  {
+   "id": "B-1504",
+   "colour": "grey",
+   "building": "B",
+   "returns": "18:55",
+   "leaves": "06:13",
+   "spot": 55
+  },
+  {
+   "id": "B-1601",
+   "colour": "white",
+   "building": "B",
+   "returns": "19:44",
+   "leaves": null,
+   "spot": 101
+  },
+  {
+   "id": "B-1603",
+   "colour": "blue",
+   "building": "B",
+   "returns": "21:11",
+   "leaves": "05:45",
+   "spot": 54
+  },
+  {
+   "id": "B-1604",
+   "colour": "white",
+   "building": "B",
+   "returns": "20:41",
+   "leaves": "08:55",
+   "spot": 87
+  },
+  {
+   "id": "B-1701",
+   "colour": "grey",
+   "building": "B",
+   "returns": "19:46",
+   "leaves": "08:41",
+   "spot": 79
+  },
+  {
+   "id": "B-1702",
+   "colour": "silver",
+   "building": "B",
+   "returns": "18:40",
+   "leaves": "08:54",
+   "spot": 103
+  },
+  {
+   "id": "B-1703",
+   "colour": "grey",
+   "building": "B",
+   "returns": "19:23",
+   "leaves": "09:45",
+   "spot": 48
+  },
+  {
+   "id": "B-1802",
+   "colour": "silver",
+   "building": "B",
+   "returns": "18:51",
+   "leaves": "07:54",
+   "spot": 64
+  },
+  {
+   "id": "B-1803",
+   "colour": "blue",
+   "building": "B",
+   "returns": "20:20",
+   "leaves": "08:49",
+   "spot": 56
+  },
+  {
+   "id": "B-1804",
+   "colour": "blue",
+   "building": "B",
+   "returns": "20:21",
+   "leaves": "09:54",
+   "spot": 74
+  },
+  {
+   "id": "B-1901",
+   "colour": "red",
+   "building": "B",
+   "returns": "20:07",
+   "leaves": "10:39",
+   "spot": 44
+  },
+  {
+   "id": "B-1903",
+   "colour": "white",
+   "building": "B",
+   "returns": "19:42",
+   "leaves": "08:46",
+   "spot": 82
+  },
+  {
+   "id": "B-1904",
+   "colour": "red",
+   "building": "B",
+   "returns": "19:25",
+   "leaves": null,
+   "spot": 28
+  },
+  {
+   "id": "B-201",
+   "colour": "silver",
+   "building": "B",
+   "returns": "20:23",
+   "leaves": "09:55",
+   "spot": 100
+  },
+  {
+   "id": "B-202",
+   "colour": "silver",
+   "building": "B",
+   "returns": "19:53",
+   "leaves": null,
+   "spot": 98
+  },
+  {
+   "id": "B-203",
+   "colour": "silver",
+   "building": "B",
+   "returns": "19:42",
+   "leaves": null,
+   "spot": 20
+  },
+  {
+   "id": "B-204",
+   "colour": "white",
+   "building": "B",
+   "returns": "20:55",
+   "leaves": "07:28",
+   "spot": 65
+  },
+  {
+   "id": "B-301",
+   "colour": "grey",
+   "building": "B",
+   "returns": "18:02",
+   "leaves": "06:36",
+   "spot": 99
+  },
+  {
+   "id": "B-303",
+   "colour": "white",
+   "building": "B",
+   "returns": "19:40",
+   "leaves": "08:50",
+   "spot": 105
+  },
+  {
+   "id": "B-304",
+   "colour": "white",
+   "building": "B",
+   "returns": "21:19",
+   "leaves": "09:08",
+   "spot": 90
+  },
+  {
+   "id": "B-401",
+   "colour": "red",
+   "building": "B",
+   "returns": "20:00",
+   "leaves": "07:23",
+   "spot": 95
+  },
+  {
+   "id": "B-402",
+   "colour": "white",
+   "building": "B",
+   "returns": "19:18",
+   "leaves": "09:17",
+   "spot": 35
+  },
+  {
+   "id": "B-502",
+   "colour": "white",
+   "building": "B",
+   "returns": "18:43",
+   "leaves": "07:28",
+   "spot": 120
+  },
+  {
+   "id": "B-503",
+   "colour": "white",
+   "building": "B",
+   "returns": "19:45",
+   "leaves": "08:14",
+   "spot": 69
+  },
+  {
+   "id": "B-504",
+   "colour": "silver",
+   "building": "B",
+   "returns": "19:26",
+   "leaves": "09:12",
+   "spot": 36
+  },
+  {
+   "id": "B-601",
+   "colour": "silver",
+   "building": "B",
+   "returns": "18:08",
+   "leaves": "10:52",
+   "spot": 40
+  },
+  {
+   "id": "B-603",
+   "colour": "silver",
+   "building": "B",
+   "returns": "19:01",
+   "leaves": null,
+   "spot": 21
+  },
+  {
+   "id": "B-604",
+   "colour": "red",
+   "building": "B",
+   "returns": "20:01",
+   "leaves": null,
+   "spot": 3
+  },
+  {
+   "id": "B-701",
+   "colour": "white",
+   "building": "B",
+   "returns": "22:11",
+   "leaves": "07:28",
+   "spot": 70
+  },
+  {
+   "id": "B-703",
+   "colour": "grey",
+   "building": "B",
+   "returns": "18:48",
+   "leaves": "07:21",
+   "spot": 14
+  },
+  {
+   "id": "B-704",
+   "colour": "red",
+   "building": "B",
+   "returns": "20:08",
+   "leaves": "08:29",
+   "spot": 37
+  },
+  {
+   "id": "B-801",
+   "colour": "white",
+   "building": "B",
+   "returns": "21:10",
+   "leaves": "09:35",
+   "spot": 51
+  },
+  {
+   "id": "B-802",
+   "colour": "silver",
+   "building": "B",
+   "returns": "19:25",
+   "leaves": "10:48",
+   "spot": 118
+  },
+  {
+   "id": "B-803",
+   "colour": "white",
+   "building": "B",
+   "returns": "18:58",
+   "leaves": "07:18",
+   "spot": 104
+  },
+  {
+   "id": "B-901",
+   "colour": "silver",
+   "building": "B",
+   "returns": "19:26",
+   "leaves": "07:20",
+   "spot": 38
+  },
+  {
+   "id": "B-902",
+   "colour": "red",
+   "building": "B",
+   "returns": "19:12",
+   "leaves": "10:46",
+   "spot": 11
+  },
+  {
+   "id": "B-904",
+   "colour": "grey",
+   "building": "B",
+   "returns": "19:58",
+   "leaves": "08:44",
+   "spot": 52
+  }
+ ]
+}

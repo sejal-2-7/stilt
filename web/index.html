@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stilt</title>
+<link rel="icon" href="/web/icon.svg">
+<link rel="stylesheet" href="/web/style.css">
+<script type="module" src="/web/app.js"></script>
+</head>
+<body>
+<header>
+  <h1>Stilt</h1>
+  <form id="setup">
+    <label>Lot
+      <select id="size">
+        <option value="building">1 building, 40 spots</option>
+        <option value="pair" selected>2 buildings, 120 spots</option>
+        <option value="deep">2 buildings, 216 spots, deep rows</option>
+        <option value="complex">8 buildings, 640 spots</option>
+        <option value="file" hidden>From a file</option>
+      </select>
+    </label>
+    <label>People <input id="seed" type="number" min="0" max="999999" step="1" value="1" required></label>
+    <label>They park
+      <select id="habit">
+        <option value="considerate">all the way in</option>
+        <option value="careless">on the first free spot</option>
+        <option value="hand" hidden>where you put them</option>
+      </select>
+    </label>
+    <label>They are
+      <select id="off">
+        <option value="0">on time</option>
+        <option value="20">20 minutes off</option>
+        <option value="40">40 minutes off</option>
+        <option value="60">an hour off</option>
+      </select>
+    </label>
+    <button type="button" id="another" disabled>Another night</button>
+  </form>
+  <div class="files">
+    <button type="button" id="open">Open a file</button>
+    <button type="button" id="save">Save</button>
+    <input type="file" id="file" accept=".json,application/json" hidden>
+  </div>
+</header>
+
+<main>
+  <section class="outcome" aria-live="polite">
+    <h2 id="headline">Parking everybody…</h2>
+    <p id="detail"></p>
+  </section>
+
+  <div class="work">
+    <section class="ground" aria-label="The parking lot">
+      <svg id="lot" role="group" aria-label="Parking lot. Choose a car to see what happens to it."></svg>
+      <div class="timeline">
+        <p id="moment"><b id="clock"></b> <span id="happening"></span></p>
+        <svg id="ticks" aria-hidden="true" preserveAspectRatio="none"></svg>
+        <input id="slider" type="range" min="0" value="0" step="1" aria-label="Time of the night">
+        <div class="stepper">
+          <button type="button" id="previous">Previous call</button>
+          <button type="button" id="next">Next call</button>
+          <span class="key"><i class="evening"></i> coming home <i class="morning"></i> going out</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="side">
+      <section id="car" aria-labelledby="car-name">
+        <form id="find">
+          <label>Car <input id="wanted" type="text" size="8" autocomplete="off" spellcheck="false" maxlength="20" placeholder="A-402"></label>
+          <button type="submit">Find</button>
+        </form>
+        <h3 id="car-name">Choose a car</h3>
+        <p id="car-text">Choose one in the lot, or type its flat. Then you can move it and see what that does to the calls.</p>
+        <button type="button" id="move" hidden>Move this car</button>
+      </section>
+      <section aria-labelledby="register-title">
+        <h3 id="register-title">Who phoned whom</h3>
+        <ol id="register" tabindex="0" aria-label="Every phone call"></ol>
+      </section>
+    </div>
+  </div>
+</main>
+</body>
+</html>

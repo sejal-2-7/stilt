@@ -1,0 +1,128 @@
+/* Painted concrete: a blue-grey floor with white lines, pillars in yellow and
+   black, and paper-white around it. Yellow means "in the way", everywhere. */
+:root {
+  --paper: #f4f6fa;
+  --sheet: #ffffff;
+  --ink: #1a2238;
+  --quiet: #55607a;
+  --line: #c9d0de;
+  --floor: #46506a;
+  --lane: #566180;
+  --warn: #ffcf24;
+  --moving: #2c6bed;
+  --evening: #7a5bd0;
+  --morning: #e2721b;
+  font-family: "Avenir Next", Avenir, "Segoe UI", Cantarell, Ubuntu, "Noto Sans", "DejaVu Sans", sans-serif;
+  font-size: 16px;
+  line-height: 1.45;
+  color: var(--ink);
+  background: var(--paper);
+}
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; }
+h1, h2, h3, p { margin: 0; }
+h1 { font-size: 1.35rem; padding: .1rem .7rem; color: #000; background: var(--warn); }
+h3 { font-size: 1.1rem; }
+
+button, input, select { font: inherit; color: inherit; }
+button, select, input[type="text"], input[type="number"] {
+  padding: .35rem .7rem;
+  border: 1px solid #8f9ab3;
+  border-radius: 5px;
+  background: var(--sheet);
+}
+button { cursor: pointer; }
+button:hover:not(:disabled) { border-color: var(--ink); }
+button:disabled { opacity: .45; cursor: default; }
+input[type="number"] { width: 4.6rem; }
+:focus-visible { outline: 3px solid var(--moving); outline-offset: 2px; }
+
+header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .7rem 1.6rem;
+  padding: .9rem 1.5rem;
+  border-bottom: 1px solid var(--line);
+  background: var(--sheet);
+}
+#setup { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem .9rem; }
+.files { display: flex; gap: .5rem; margin-left: auto; }
+
+main { max-width: 104rem; margin: 0 auto; padding: 1.3rem 1.5rem 2.5rem; }
+.outcome { min-height: 5.2rem; margin-bottom: 1rem; }
+#headline { font-size: 1.9rem; line-height: 1.2; }
+#detail { margin-top: .3rem; max-width: 100ch; color: var(--quiet); }
+
+.work { display: grid; grid-template-columns: minmax(0, 1fr) 23rem; gap: 1.6rem; align-items: start; }
+
+#lot { display: block; width: 100%; max-height: 54vh; background: var(--paper); }
+#lot .floor, #lot .lane { shape-rendering: crispEdges; }
+#lot .floor { fill: var(--floor); }
+#lot .lane { fill: var(--lane); }
+#lot .spot { fill: transparent; stroke: #fff; stroke-opacity: .55; stroke-width: .5; }
+#lot .number { fill: #fff; fill-opacity: .6; font-size: 3.4px; text-anchor: middle; }
+#lot .pillar { fill: url(#stripes); }
+#lot .lift { fill: #fff; }
+#lot .lift-name { fill: var(--ink); font-size: 6.5px; font-weight: 700; text-anchor: middle; dominant-baseline: central; }
+#lot .barrier { stroke: #fff; stroke-width: 1.6; stroke-dasharray: 1.5 1.5; }
+#lot .gate-name { fill: #fff; font-size: 3.6px; text-anchor: middle; dominant-baseline: central; }
+#lot .choosable { cursor: pointer; }
+#lot .choosable:hover .spot, #lot .choosable:focus-visible .spot { fill: var(--moving); fill-opacity: .6; }
+#lot .way { fill: none; stroke: var(--moving); stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; stroke-opacity: .85; }
+
+#lot .car { cursor: pointer; }
+#lot .car .body { stroke: #1a2238; stroke-width: .4; }
+#lot .car .glass { fill: #26324c; fill-opacity: .8; }
+#lot .car.in-the-way .body { fill: var(--warn); stroke: #000; stroke-width: .9; }
+#lot .car.moving .body { fill: var(--moving); stroke: #fff; stroke-width: .9; }
+#lot .car.chosen .ring { stroke: var(--moving); stroke-width: 1.6; }
+#lot .car .ring { fill: none; stroke: none; }
+#lot .car .turn { font-size: 6px; font-weight: 800; text-anchor: middle; dominant-baseline: central; fill: #000; }
+#lot .car:focus { outline: none; }
+#lot .car:focus-visible .ring { stroke: var(--moving); stroke-width: 1.6; }
+
+.timeline { margin-top: .9rem; }
+#moment { min-height: 3rem; }
+#clock { font-size: 1.35rem; font-variant-numeric: tabular-nums; margin-right: .5rem; }
+#ticks { display: block; width: 100%; height: 2.4rem; }
+#ticks .in { fill: var(--evening); }
+#ticks .out { fill: var(--morning); }
+#ticks .night { fill: var(--line); }
+#slider { display: block; width: 100%; margin: .1rem 0 .6rem; accent-color: var(--ink); }
+.stepper { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; }
+.key { margin-left: auto; color: var(--quiet); font-size: .9rem; }
+.key i { display: inline-block; width: .8rem; height: .8rem; margin-left: .7rem; vertical-align: -1px; }
+.key .evening { background: var(--evening); }
+.key .morning { background: var(--morning); }
+
+.side { display: grid; gap: 1.5rem; }
+#car { padding-bottom: 1.3rem; border-bottom: 1px solid var(--line); }
+#find { display: flex; align-items: center; gap: .5rem; margin-bottom: .9rem; }
+#car-text { margin: .25rem 0 .7rem; color: var(--quiet); white-space: pre-line; }
+#move[aria-pressed="true"] { color: #fff; background: var(--moving); border-color: var(--moving); }
+
+#register { list-style: none; margin: .5rem 0 0; padding: 0; max-height: 27rem; overflow: auto; }
+#register button {
+  display: grid;
+  grid-template-columns: 3.3rem 1fr;
+  gap: .4rem;
+  width: 100%;
+  padding: .35rem .4rem;
+  text-align: left;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  border-radius: 0;
+  background: none;
+}
+#register button:hover { background: var(--sheet); }
+#register button[aria-current] { background: var(--warn); }
+#register button > :first-child { font-variant-numeric: tabular-nums; }
+#register .none { color: var(--quiet); }
+
+@media (max-width: 64rem) {
+  .work { grid-template-columns: minmax(0, 1fr); }
+  .files { margin-left: 0; }
+}
